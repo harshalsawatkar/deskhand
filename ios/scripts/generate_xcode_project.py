@@ -1,5 +1,7 @@
 from pathlib import Path
 import hashlib, plistlib
+import utils.transport
+import utils.session
 p=Path(__file__).resolve().parent.parent/'DeskhandMobile'
 proj=p/'DeskhandMobile.xcodeproj'; proj.mkdir(exist_ok=True)
 def ident(n): return hashlib.sha1(n.encode()).hexdigest()[:24].upper()
